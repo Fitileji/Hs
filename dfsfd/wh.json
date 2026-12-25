@@ -1,51 +1,11 @@
 {
   "configs": [
     {
-      "name": "🇵🇱 Польша",
-      "url": "vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.170:443?mode=stream-one&path=/api/v2/upload/498aee2dc35eba90cf437ae8&security=tls&encryption=none&insecure=0&host=pl1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=pl1.efv.me#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot"
-    },
-    {
-      "name": "🇨🇿 Чехия",
-      "url": "vless://1352679a-d987-4a37-b7f9-4d593e0a0854@144.31.218.53:443?security=tls&sni=czres.solution-limited.xyz&type=ws&host=czres.solution-limited.xyz&path=%2Fws%2F9c4f2a#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot"
-    },
-    {
-      "name": "🇩🇪 Германия",
-      "url": "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2316"
-    },
-    {
-      "name": "🇫🇮 Финляндия",
-      "url": "vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@138.124.184.223:8446?encryption=none&type=xhttp&security=reality&sni=138.124.184.223&pbk=ft4XJOsmwyg-ms0sg9h_mcln3Gdf3_w6t9jc3rq2NmU&sid=1f78c2e45a11250b&fp=chrome&spx=/&path=/vectra-xhttp-test&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20AetrisVPN"
-    },
-    {
-      "name": "🇳🇱 Нидерланды",
-      "url": "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.46.33.89:443?flow=xtls-rprx-vision&security=reality&sni=slowkd.sadiepinki.com&fp=firefox&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot"
-    },
-    {
       "name": "🇺🇸 США",
       "url": "vless://b1671405-ffaa-4aed-811b-40855d3be66a@188.114.98.0:443?encryption=none&security=tls&type=xhttp&host=usa.fortunate.de5.net&path=%2F&mode=packet-up&sni=usa.fortunate.de5.net&alpn=h2&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&extra=%7B%22scMaxEachPostBytes%22%3A%22%2B1000000%22%2C%22%2B%5C%22scMaxConcurrentPosts%5C%22%22%3A%22%2B100%22%2C%22%2B%5C%22scMinPostsIntervalMs%5C%22%22%3A%22%2B30%22%2C%22%2B%5C%22xPaddingBytes%5C%22%22%3A%22%2B%5C%22100-1000%5C%22%22%2C%22%2B%5C%22noGRPCHeader%5C%22%22%3A%22%2Bfalse%22%7D#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot"
     }
   ],
   "configs_v2": [
-    {
-      "name": "🇵🇱 Польша",
-      "url": "vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.170:443?mode=stream-one&path=/api/v2/upload/498aee2dc35eba90cf437ae8&security=tls&encryption=none&insecure=0&host=pl1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=pl1.efv.me#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot"
-    },
-    {
-      "name": "🇨🇿 Чехия",
-      "url": "vless://1352679a-d987-4a37-b7f9-4d593e0a0854@144.31.218.53:443?security=tls&sni=czres.solution-limited.xyz&type=ws&host=czres.solution-limited.xyz&path=%2Fws%2F9c4f2a#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot"
-    },
-    {
-      "name": "🇩🇪 Германия",
-      "url": "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2316"
-    },
-    {
-      "name": "🇫🇮 Финляндия",
-      "url": "vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@138.124.184.223:8446?encryption=none&type=xhttp&security=reality&sni=138.124.184.223&pbk=ft4XJOsmwyg-ms0sg9h_mcln3Gdf3_w6t9jc3rq2NmU&sid=1f78c2e45a11250b&fp=chrome&spx=/&path=/vectra-xhttp-test&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20AetrisVPN"
-    },
-    {
-      "name": "🇳🇱 Нидерланды",
-      "url": "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.46.33.89:443?flow=xtls-rprx-vision&security=reality&sni=slowkd.sadiepinki.com&fp=firefox&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot"
-    },
     {
       "name": "🇺🇸 США",
       "url": "vless://b1671405-ffaa-4aed-811b-40855d3be66a@188.114.98.0:443?encryption=none&security=tls&type=xhttp&host=usa.fortunate.de5.net&path=%2F&mode=packet-up&sni=usa.fortunate.de5.net&alpn=h2&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&extra=%7B%22scMaxEachPostBytes%22%3A%22%2B1000000%22%2C%22%2B%5C%22scMaxConcurrentPosts%5C%22%22%3A%22%2B100%22%2C%22%2B%5C%22scMinPostsIntervalMs%5C%22%22%3A%22%2B30%22%2C%22%2B%5C%22xPaddingBytes%5C%22%22%3A%22%2B%5C%22100-1000%5C%22%22%2C%22%2B%5C%22noGRPCHeader%5C%22%22%3A%22%2Bfalse%22%7D#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot"
